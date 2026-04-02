@@ -1,0 +1,13 @@
+.admin-users {
+  padding: 40px 0;
+}
+
+.admin-users h1 {
+  margin-bottom: 24px;
+}
+
+.role-select {
+  width: auto;
+  padding: 6px 12px;
+  font-size: 13px;
+}
