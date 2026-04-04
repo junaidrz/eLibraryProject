@@ -18,7 +18,7 @@
     <description>Backend API for eLibrary Management System</description>
 
     <properties>
-        <java.version>17</java.version>
+        <java.version>21</java.version>
         <jjwt.version>0.12.3</jjwt.version>
     </properties>
 
@@ -88,6 +88,14 @@
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Apache HttpClient 5 — TestRestTemplate uses it automatically
+             to buffer POST bodies and handle 401 responses without retrying -->
+        <dependency>
+            <groupId>org.apache.httpcomponents.client5</groupId>
+            <artifactId>httpclient5</artifactId>
             <scope>test</scope>
         </dependency>
     </dependencies>
